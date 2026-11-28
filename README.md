@@ -45,4 +45,5 @@ pixi run test
 pixi run cppcheck
 ```
 
-![image](https://github.com/rboston628/THRAIN/blob/main/documentation/thrain.png)
+![THRAIN icon](documentation/thrain.png#gh-light-mode-only)
+![THRAIN icon](documentation/thrain_dark.png#gh-dark-mode-only)
