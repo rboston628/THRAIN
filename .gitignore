@@ -67,6 +67,7 @@ lib/*.o
 !documentation/
 !documentation/documentation.pdf
 !documentation/thrain.png
+!documentation/thrain_dark.png
 !documentation/mathematica/
 !documentation/mathematica/*.nb
 # but not the text source files or aux files
